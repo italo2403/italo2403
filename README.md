@@ -3,9 +3,11 @@
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%ADtalo-nunes-pereira-72463590/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=italo2403&show_icons=true&theme=radical)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=italo2403)](https://github.com/italo2403/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=italo2403&show_icons=true&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=italo2403&show_icons=true&include_all_commits=true)
+
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=italo2403)](https://github-stats-extended.vercel.app/api/top-langs?username=italo2403&langs_count=4)
+
 
 
 ## Linguagens Usadas
